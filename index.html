@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing-Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Typing-Test</h1>
+    </header>
+
+    <main>
+        <div id="custom-text-container">
+            <h2>Eigenen Text eingeben </h2>
+            <textarea id="custom-text" rows="3" placeholder="Hier deinen Text eingeben..."></textarea>
+
+            <h3>Größe anpassen</h3>
+            <label for="text-width">Breite (%): </label>
+            <input type="number" id="text-width" min="50" max="100" value="90">
+            <label for="text-height">Höhe (px): </label>
+            <input type="number" id="text-height" min="50" max="500" value="100">
+        </div>
+
+        <div id="time-buttons">
+            <button class="time-btn" data-time="1">1 Minute</button>
+            <button class="time-btn" data-time="2">2 Minuten</button>
+            <button class="time-btn" data-time="5">5 Minuten</button>
+            <button class="time-btn" data-time="10">10 Minuten</button>
+        </div>
+
+        <div id="text-container">
+            <p id="text-to-type"></p>
+        </div>
+
+        <textarea id="user-input" rows="3" placeholder="Hier tippen..." disabled></textarea>
+
+        <p id="wpm-display">WPM: 0</p>
+        <p id="error-display">Fehler: 0</p>
+        <p id="accuracy-display">Genauigkeit: 100%</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sebastian Walther</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
